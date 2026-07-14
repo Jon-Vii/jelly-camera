@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Jelly Camera</string>
+    <string name="capturing">Capturing…</string>
+    <string name="take_photo">Take photo</string>
+    <string name="flash_off">Flash off</string>
+    <string name="flash_on">Flash on</string>
+    <string name="flash_unavailable">Flash unavailable on this camera</string>
+    <string name="open_controls">Camera controls</string>
+    <string name="close_controls">Close camera controls</string>
+    <string name="controls_opened">Camera controls opened</string>
+    <string name="flip_camera">Switch camera</string>
+    <string name="switching_mode">Switching mode…</string>
+    <string name="switching_camera">Switching camera…</string>
+    <string name="opening_camera">Opening camera…</string>
+    <string name="capture_timeout">Photo is taking longer than expected</string>
+    <string name="controls_hint">Controls: 48 MP, RAW, exposure</string>
+    <string name="camera_controls_title">CAMERA CONTROLS</string>
+    <string name="quality_resolution">Quality resolution</string>
+    <string name="detail_resolution">48 megapixel resolution</string>
+    <string name="jpeg_format">JPEG format</string>
+    <string name="raw_format">RAW DNG format</string>
+    <string name="exposure_compensation">Exposure compensation</string>
+    <string name="quality_mode_hint">Quality ready · best for everyday photos</string>
+    <string name="detail_mode_hint">48 MP ready · bright light, hold steady</string>
+    <string name="raw_mode_hint">RAW ready · DNG editing required</string>
+    <string name="jpeg_mode_hint">JPG ready · processed by the camera</string>
+    <string name="flash_capture_hint">Flash on · fires when taking a photo</string>
+    <string name="flash_disabled_hint">Flash off</string>
+    <string name="details">Details</string>
+    <string name="camera_details">Camera details</string>
+    <string name="camera_not_ready">Camera is not ready</string>
+    <string name="close">Close</string>
+    <string name="camera_permission_title">Camera access needed</string>
+    <string name="camera_permission_retry_message">Jelly Camera needs camera access for the viewfinder and photos. Try the permission request again.</string>
+    <string name="camera_permission_settings_message">Camera access is turned off. Enable Camera for Jelly Camera in Android settings.</string>
+    <string name="requesting_camera_access">Requesting camera access…</string>
+    <string name="camera_access_required">Camera access required</string>
+    <string name="try_again">Try again</string>
+    <string name="open_settings">Open settings</string>
+    <string name="could_not_open_settings">Could not open Android settings</string>
+    <string name="ev_zero">EV 0</string>
+    <string name="ev_value">EV %1$+.1f</string>
+</resources>
